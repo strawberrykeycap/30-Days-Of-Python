@@ -23,3 +23,17 @@ print(type('Asabeneh'))          # String
 print(type([1, 2, 3]))           # List
 print(type({'name': 'Asabeneh'}))  # Dictionary
 print(type({9.8, 3.14, 2.7}))    # Tuple
+
+
+# my additions 
+
+print("This is a string")
+
+print(98 * 2)
+
+print(type(10))
+print(type(3.14/5))
+print(type("Hello console"))
+print(type[1, 2, 3, 4, 5])
+print(type({'name': 'Asbaeneg'}))
+print(type({9.8, 3.14, 2.7}))
