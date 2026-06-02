@@ -14,3 +14,9 @@ person = {
 }
 
 
+def print_person_info(person):
+     print("First Name", person["firstname"])
+     print("Age:", person["age"])
+     print("Country:",person["country"])
+     print("City:", person["city"])
+     
